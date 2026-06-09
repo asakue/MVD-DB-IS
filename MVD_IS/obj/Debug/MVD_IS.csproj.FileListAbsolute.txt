@@ -1,0 +1,6 @@
+C:\Users\gurzi\Downloads\MVD_IS_CSharp\MVD_IS\MVD_IS\bin\Debug\MVD_IS.exe
+C:\Users\gurzi\Downloads\MVD_IS_CSharp\MVD_IS\MVD_IS\bin\Debug\MVD_IS.pdb
+C:\Users\gurzi\Downloads\MVD_IS_CSharp\MVD_IS\MVD_IS\obj\Debug\MVD_IS.csproj.AssemblyReference.cache
+C:\Users\gurzi\Downloads\MVD_IS_CSharp\MVD_IS\MVD_IS\obj\Debug\MVD_IS.csproj.CoreCompileInputs.cache
+C:\Users\gurzi\Downloads\MVD_IS_CSharp\MVD_IS\MVD_IS\obj\Debug\MVD_IS.exe
+C:\Users\gurzi\Downloads\MVD_IS_CSharp\MVD_IS\MVD_IS\obj\Debug\MVD_IS.pdb
